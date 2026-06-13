@@ -1,5 +1,7 @@
 # Safety-Router Transparency
 
+Update (2026-06-12): Following a US government export-control directive, Anthropic suspended access to Fable 5 and Mythos 5 for all customers. The Fable-to-Opus routing described in this repository was observed before that suspension. The framework is general and does not depend on Fable being available. See Anthropic's statement: https://www.anthropic.com/news/fable-mythos-access
+
 A design framework and evaluation set for how a model-routing safety layer should explain itself to a benign user, without disclosing the trigger to an adversary.
 
 ## Scope and framing
